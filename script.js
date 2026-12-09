@@ -33,17 +33,15 @@ document.getElementById("contactForm").addEventListener(
         event.preventDefault();
 
         const name = document.getElementById("name").value;
-        const email = document.getElementById("email").value;
         const phone = document.getElementById("phone").value;
         const message = document.getElementById("message").value;
 
         // CHANGE THIS TO YOUR WHATSAPP NUMBER
-        const whatsappNumber = "919876543210";
+        const whatsappNumber = "9009572703";
 
         const text =
-            "Hello Shri Ram Plywood!" +
+            "Hello Plywood Corner!" +
             "\nName: " + name +
-            "\nEmail: " + email +
             "\nPhone: " + phone +
             "\nMessage: " + message;
 
