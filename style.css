@@ -1,4 +1,3 @@
-
 /* BASIC SETTINGS */
 * {
     margin: 0;
@@ -82,13 +81,10 @@ nav a:hover {
     padding: 80px 8%;
 
     background:
-        linear-gradient(
-            90deg,
+        linear-gradient(90deg,
             rgba(25, 15, 8, 0.88),
-            rgba(25, 15, 8, 0.25)
-        ),
-        url("https://images.unsplash.com/photo-1600607687920-4e2a09cf159d?w=1600")
-        center/cover no-repeat;
+            rgba(25, 15, 8, 0.25)),
+        url("https://images.unsplash.com/photo-1600607687920-4e2a09cf159d?w=1600") center/cover no-repeat;
 }
 
 .hero-content {
@@ -114,7 +110,7 @@ nav a:hover {
     color: #e7b879;
 }
 
-.hero-content > p:not(.small-heading) {
+.hero-content>p:not(.small-heading) {
     line-height: 1.8;
     margin-bottom: 30px;
     font-size: 17px;
@@ -160,7 +156,7 @@ nav a:hover {
     margin-bottom: 15px;
 }
 
-.section-heading > p:not(.small-heading) {
+.section-heading>p:not(.small-heading) {
     color: #777;
     line-height: 1.7;
 }
@@ -175,12 +171,16 @@ nav a:hover {
 
 .about-image img {
     width: 100%;
-    height: auto;
+    height: 420px;
     object-fit: cover;
-        display: block;
-
     border-radius: 8px;
+
+
 }
+
+
+
+
 
 .about-content p:not(.small-heading) {
     color: #777;
@@ -380,6 +380,7 @@ footer p {
 
 /* RESPONSIVE TABLET */
 @media (max-width: 1000px) {
+
     .product-container,
     .features,
     .gallery-container {
@@ -451,28 +452,42 @@ footer p {
 }
 
 /* SMALL MOBILE */
-@media (max-width: 480px) {
+/* Mobile Responsive - 480px */
+@media screen and (max-width: 480px) {
 
     .product-container,
     .features,
     .gallery-container {
         grid-template-columns: 1fr;
+        gap: 20px;
     }
 
     .hero h1 {
-        font-size: 36px;
+        font-size: 32px;
+        line-height: 1.3;
     }
 
     .hero .btn {
-        margin: 5px 0;
+        display: inline-block;
+        margin: 5px;
     }
 
     .gallery-container img {
-        height: 250px;
+        width: 100%;
+        height: auto;
+        object-fit: cover;
     }
 
     .footer-links a {
         display: inline-block;
         margin: 8px;
     }
+
+    .about-image img {
+        height: 250px;
+        width: 94vw;
+        margin-left: -10px;
+
+    }
+
 }

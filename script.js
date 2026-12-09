@@ -3,7 +3,7 @@
 const menuBtn = document.getElementById("menuBtn");
 const navMenu = document.getElementById("navMenu");
 
-menuBtn.addEventListener("click", function() {
+menuBtn.addEventListener("click", function () {
     navMenu.classList.toggle("active");
 
     if (navMenu.classList.contains("active")) {
@@ -14,8 +14,8 @@ menuBtn.addEventListener("click", function() {
 });
 
 // CLOSE MENU AFTER CLICKING
-document.querySelectorAll("#navMenu a").forEach(function(link) {
-    link.addEventListener("click", function() {
+document.querySelectorAll("#navMenu a").forEach(function (link) {
+    link.addEventListener("click", function () {
         navMenu.classList.remove("active");
         menuBtn.innerHTML = "☰";
     });
@@ -28,7 +28,7 @@ document.getElementById("year").textContent =
 // CONTACT FORM - WHATSAPP
 document.getElementById("contactForm").addEventListener(
     "submit",
-    function(event) {
+    function (event) {
 
         event.preventDefault();
 
@@ -37,8 +37,7 @@ document.getElementById("contactForm").addEventListener(
         const message = document.getElementById("message").value;
 
         // CHANGE THIS TO YOUR WHATSAPP NUMBER
-        const whatsappNumber = "9009572703";
-
+        const whatsappNumber = "919009572703";
         const text =
             "Hello Plywood Corner!" +
             "\nName: " + name +
