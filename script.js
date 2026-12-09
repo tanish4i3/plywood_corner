@@ -37,7 +37,7 @@ document.getElementById("contactForm").addEventListener(
         const message = document.getElementById("message").value;
 
         // CHANGE THIS TO YOUR WHATSAPP NUMBER
-        const whatsappNumber = "+919009572703";
+        const whatsappNumber = "+91 9009572703";
 
         const text =
             "Hello Plywood Corner!" +
